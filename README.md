@@ -37,7 +37,8 @@ sudo sh -c 'umask 077 && d=$(mktemp -d /root/.gandy-mcp-XXXXXX) && curl -fsSLo "
 ```
 
 **Antes de ejecutarlo, compara la huella** `0c194d490983924a362265f97c7d137b69a62577556029107a55245d00f7ebc3` con la que el propietario de esta distribución publica por un canal
-que no es GitHub ([docs/VERIFICAR.md](docs/VERIFICAR.md)).
+que no es GitHub: [huellas.gandywilliam.dev](https://huellas.gandywilliam.dev/) ([texto plano](https://huellas.gandywilliam.dev/huellas.txt)).
+Comprueba también la huella de la clave de firma indicada abajo. Si no coinciden, no instales. Consulta [docs/VERIFICAR.md](docs/VERIFICAR.md).
 
 | Huella | Valor |
 |---|---|

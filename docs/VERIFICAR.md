@@ -20,6 +20,10 @@ La huella del programa de arranque y la de la clave de firma se publican en este
 puede cambiar a la vez una release y esta página. Por eso el propietario de la distribución las publica **también** fuera de
 GitHub, y la instalación debe compararlas con esa copia.
 
+Canal oficial independiente: [huellas.gandywilliam.dev](https://huellas.gandywilliam.dev/)
+([huellas.txt](https://huellas.gandywilliam.dev/huellas.txt)). Antes de ejecutar cualquier programa descargado, comprueba que
+coinciden las huellas del programa de arranque y de la clave de firma; si no coinciden, no instales y avisa mediante el informe privado de vulnerabilidades del repositorio.
+
 **Huellas vigentes:**
 - **Programa de arranque:** `0c194d490983924a362265f97c7d137b69a62577556029107a55245d00f7ebc3`.
 - **Clave de firma:** `SHA256:FRDd1JPAobhFqHjNfWvwXTbT+g6TK08TQ24KOTAz8z8`; su clave pública, en [`gandy-mcp-release.pub`](../gandy-mcp-release.pub).
