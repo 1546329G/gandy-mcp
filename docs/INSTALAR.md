@@ -33,6 +33,7 @@ Repetir el comando en un servidor ya instalado no cambia nada.
 - el código, en `/opt/gandy-observe/releases/VERSIÓN`;
 - la copia verificada de la release, en `/root/gandy-mcp-VERSIÓN` (solo root);
 - la orden `gandy-mcp`, para el propietario (`sudo gandy-mcp status`).
+- el token «local» para conectar un cliente MCP desde tu equipo por un túnel SSH: [CLIENTE-LOCAL.md](CLIENTE-LOCAL.md).
 
 ## Actualizar
 

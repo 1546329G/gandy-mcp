@@ -50,6 +50,7 @@ Comprueba también la huella de la clave de firma indicada abajo. Si no coincide
 - **Si algo no coincide,** se detiene sin cambiar nada.
 - **Siguientes pasos:**
   - requisitos, actualización, vuelta atrás y desinstalación: [docs/INSTALAR.md](docs/INSTALAR.md);
+  - conectar un cliente MCP desde tu equipo por un túnel SSH, sin exponer nada: [docs/CLIENTE-LOCAL.md](docs/CLIENTE-LOCAL.md);
   - modelo de seguridad: [SECURITY.md](SECURITY.md).
 
 ## Licencia
